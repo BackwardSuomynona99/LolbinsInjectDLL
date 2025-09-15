@@ -1,6 +1,5 @@
 # LolbinsInjectDLL
 
-LolbinsInjectDLL
 
 This project is a proof‑of‑concept script that uses built‑in Windows programs (so‑called "lolbins") to inject a DLL into another process. The batch file Lolscript.bat takes a DLL file and uses waitfor.exe and mavinject.exe to load it into a process.
 
